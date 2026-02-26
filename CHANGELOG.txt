@@ -1,1 +1,2 @@
 26/02/26- version 1.0
+26/02/26-feature section was added to the README, -version 1.1
